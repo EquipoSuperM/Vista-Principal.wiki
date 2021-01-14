@@ -1,4 +1,4 @@
-![tecnm LOGO](https://i.postimg.cc/nrWBzXmL/Logo-Tec-NM-2017.png) ____________________________________________________________   ![ITT logo](https://i.postimg.cc/500XCxbQ/titt-lo-GO.jpg)
+![tecnm LOGO](https://i.postimg.cc/nrWBzXmL/Logo-Tec-NM-2017.png) __________________________________________________   ![ITT logo](https://i.postimg.cc/500XCxbQ/titt-lo-GO.jpg)
 
 
 

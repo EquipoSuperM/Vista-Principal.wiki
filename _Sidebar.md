@@ -7,7 +7,7 @@
 * [Portada](https://github.com/EquipoSuperM/Vista-Principal/wiki/Portada)
 * [Índice](https://github.com/EquipoSuperM/Vista-Principal/wiki/Indice)
 * [Lista de figuras](https://github.com/EquipoSuperM/Vista-Principal/wiki/Lista-de-Figuras)
-* [Lista de tablas](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Lista de tablas](https://github.com/EquipoSuperM/Vista-Principal/wiki/LITA-DE-TABLAS)
 * [Introducción](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Participantes en el proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Descripción del sistema actual](https://github.com/EquipoSuperM/Vista-Principal/wiki)

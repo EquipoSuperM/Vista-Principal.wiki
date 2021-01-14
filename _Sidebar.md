@@ -10,7 +10,7 @@
 * [Lista de tablas](https://github.com/EquipoSuperM/Vista-Principal/wiki/LITA-DE-TABLAS)
 * [Introducción](https://github.com/EquipoSuperM/Vista-Principal/wiki/INTRODUCCI%C3%93N)
 * [Participantes en el proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/PARTICIPANTES-DEL-PROYECTO)
-* [Descripción del sistema actual](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Descripción del sistema actual](https://github.com/EquipoSuperM/Vista-Principal/wiki/DESCRIPCI%C3%93N-DE-SISTEMA-ACTUAL)
 * [Objetivos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Contrato de lanzamiento del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Catálogo de requisitos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki)

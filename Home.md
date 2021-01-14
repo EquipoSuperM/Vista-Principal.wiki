@@ -1,1 +1,2 @@
-Welcome to the Vista-Principal wiki!
+Bienvenido a la Wiki de nuestro proyecto
+# Super M

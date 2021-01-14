@@ -13,7 +13,7 @@
 * [Participantes en el proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Descripción del sistema actual](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Objetivos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Contrato de lanzamiento del equipo de desarrollo(https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Contrato de lanzamiento del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Catálogo de requisitos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Requisitos de almacenamiento de información](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Requisitos funcionales](https://github.com/EquipoSuperM/Vista-Principal/wiki)

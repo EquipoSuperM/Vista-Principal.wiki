@@ -23,3 +23,31 @@
 * [Requisitos no funcionalesl](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Matriz de rastreabilidad objetivos/requisitos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Contrato de inicio de lanzamiento de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+
+**Planeación**
+* [Estructura de desglose de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Costos de desarrollo del proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+
+**Producto DRA**
+* [Vistas de Casos de Usos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Diagrama de Clases](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Vistas de proceso](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Vistas de implementación](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Gestión de Repositorios Servidor de producción ](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Metodología de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+
+**Metodología de desarrollo Ejecución**
+* [Sprint 1](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Sprint 2](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Sprint 3](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Sprint 4](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Conclusion](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+
+**Cierre**
+* [Anexos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Acronimos](https://github.com/EquipoSuperM/Vista-Principal/wiki)

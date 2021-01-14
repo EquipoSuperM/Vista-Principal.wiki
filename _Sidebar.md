@@ -4,9 +4,9 @@
 
  **Producto DRS Inicio**
 
-* [Portada](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Portada](https://github.com/EquipoSuperM/Vista-Principal/wiki/Portada)
 * [Índice](https://github.com/EquipoSuperM/Vista-Principal/wiki/Indice)
-* [Portada](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Portada](https://github.com/EquipoSuperM/Vista-Principal/wiki/Portada)
 * [Lista de figuras](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Lista de tablas](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Introducción](https://github.com/EquipoSuperM/Vista-Principal/wiki)

@@ -33,7 +33,7 @@
 * [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki/14-ROL-Y-PERFIL-DEL-EQUIPO-DE-DESARROLLO)
 
 **Producto DRA**
-* [Vistas de Casos de Usos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Vistas de Casos de Usos](https://github.com/EquipoSuperM/Vista-Principal/wiki/15-VISTAS-DE-CASOS-DE-USO)
 * [Diagrama de Clases](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Vistas de proceso](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Vistas de implementación](https://github.com/EquipoSuperM/Vista-Principal/wiki)

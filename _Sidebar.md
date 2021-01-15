@@ -16,7 +16,7 @@
 * [Catálogo de requisitos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki/6-CATALOGO-DE-LOS-REQUISITOS-DEL-SISTEMA)
 * [Requisitos de almacenamiento de información](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.1-REQUISITOS-DE-ALMACENAMIENTO-DE-INFORMACI%C3%93N)
 * [Requisitos funcionales](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.2-REQUISITOS-FUNCIONALES)
-* [Diagramas de casos de usol](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Diagramas de casos de usol](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.3--DIAGRAMAS-CASOS-DE-USO)
 * [Definición de actores](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Casos de uso del sistemal](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Requisitos no funcionalesl](https://github.com/EquipoSuperM/Vista-Principal/wiki)

@@ -28,7 +28,7 @@
 * [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki/10-DIAGRAMA-DE-ACTIVIDADES-DE-GANTT)
 * [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki/11---Plan-de-Calidad)
 * [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki/11---Plan-de-Calidad)
-* [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wikihttps://github.com/EquipoSuperM/Vista-Principal/wiki/12-TEST-CASE-(TEST-LINK))
 * [Costos de desarrollo del proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 

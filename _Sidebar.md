@@ -19,7 +19,7 @@
 * [Diagramas de casos de usol](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.3--DIAGRAMAS-CASOS-DE-USO)
 * [Definición de actores](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.4--DEFINICI%C3%93N-DE-ACTORES-DEL-SISTEMA)
 * [Casos de uso del sistemal](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.5-CASOS-DE-USOS)
-* [Requisitos no funcionalesl](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Requisitos no funcionalesl](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.6--REQUISITOS-NO-FUNCIONALES)
 * [Matriz de rastreabilidad objetivos/requisitos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Contrato de inicio de lanzamiento de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 

@@ -30,7 +30,7 @@
 * [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki/11---Plan-de-Calidad)
 * [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wikihttps://github.com/EquipoSuperM/Vista-Principal/wiki/12-TEST-CASE-(TEST-LINK))
 * [Costos de desarrollo del proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/13-Costos-de-desarrollo-del-proyecto)
-* [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki/14-ROL-Y-PERFIL-DEL-EQUIPO-DE-DESARROLLO)
 
 **Producto DRA**
 * [Vistas de Casos de Usos](https://github.com/EquipoSuperM/Vista-Principal/wiki)

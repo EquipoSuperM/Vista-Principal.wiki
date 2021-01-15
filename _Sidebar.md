@@ -20,12 +20,12 @@
 * [Definición de actores](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.4--DEFINICI%C3%93N-DE-ACTORES-DEL-SISTEMA)
 * [Casos de uso del sistemal](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.5-CASOS-DE-USOS)
 * [Requisitos no funcionalesl](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.6--REQUISITOS-NO-FUNCIONALES)
-* [Matriz de rastreabilidad objetivos/requisitos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Contrato de inicio de lanzamiento de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Matriz de rastreabilidad objetivos/requisitos](https://github.com/EquipoSuperM/Vista-Principal/wiki/7-MATRIZ-DE-TRAZABILIDAD-OBJETIVOS-REQUISITOS)
+* [Contrato de inicio de lanzamiento de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/8-CONTRATO-DE-INICIO-DE-LANZAMIENTO-DE-PROYECTO)
 
 **Planeación**
 * [Estructura de desglose de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/9-ESTRUCTURA-DE-DESGLOSE-DE-PROYECTO)
-* [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki/10-DIAGRAMA-DE-ACTIVIDADES-DE-GANTT)
 * [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wiki)

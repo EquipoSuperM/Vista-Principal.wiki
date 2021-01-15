@@ -136,157 +136,157 @@ Generamos las pruebas de nuestros Requisitos Funcionales
 
 ### PRUEBA RF-01
 
-
+![80](https://i.postimg.cc/x18p7JvF/80.png)
 ###### _Ilustración 80 Prueba RF-01_
 
 Podemos observar que efectivamente se cumple el Requisito Funcional 01
 
-
+![81](https://i.postimg.cc/V6Q7dK33/81.png)
 ###### _Ilustración 81 Registrar Datos de Usuario_
 
-
+![82](https://i.postimg.cc/6p8zzsKk/82.png)
 ###### _Ilustración 82 Registrar Datos de Usuario_
 
 
 ### PRUEBA RF-02
 
-
+![83](https://i.postimg.cc/B6R1qzkK/83.png)
 ###### _Ilustración 83 Prueba RF-02_
 
 Podemos observar que efectivamente se cumple el Requisito Funcional 02
 
-
+![84](https://i.postimg.cc/dQTyWqZm/84.png)
 ###### _Ilustración 84 Login de la App_
 
 ### PRUEBA RF-03
 
-
+![85](https://i.postimg.cc/c4B6j6xY/85.png)
 ###### _Ilustración 85 Ilustración 8 Prueba RF-03_
 
 Podemos observar que efectivamente se cumple el Requisito Funcional 03
 
-
+![86](https://i.postimg.cc/wvQSHK7W/86.png)
 ###### _Ilustración 86 Verificación de los datos del usuario para ser MODIFICADOS_
 
 ### PRUEBA RF-04
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que puede eliminar un usuario
 
-
+![87](https://i.postimg.cc/pXTgN6xZ/87.png)
 ###### _Ilustración 87 Prueba RF-04_
 
-
+![88](https://i.postimg.cc/wv2bZhGZ/88.png)
 ###### _Ilustración 88 Eliminar Usuario_
 
 ### PRUEBA RF-05
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede añadir nuevos productos a la app.
 
-
+![89](https://i.postimg.cc/brHb3TVS/89.png)
 ###### _Ilustración 89 Prueba RF-05_
 
-
+![90](https://i.postimg.cc/R0kHm8jn/90.png)
 ###### _Ilustración 90 Registrar nuevo producto_
 
 ### PRUEBA RF-06
 
-
+![91](https://i.postimg.cc/hvgQzm4D/91.png)
 ###### _Ilustración 91 Prueba RF-06_
 
 Tenemos la sección en la pantalla principal de poder consultar los productos que se encuentran en existencia
 
-
+![92](https://i.postimg.cc/c4FtC6pW/92.png)
 ###### _Ilustración 92 Inicio de App visualizamos la sección de Productos_
 
 ### PRUEBA RF-07
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede actualizar nuevos productos a la app
 
-
+![93](https://i.postimg.cc/L5N5J00D/93.png)
 ###### _Ilustración 93 Prueba RF-07_
 
-
+![94](https://i.postimg.cc/QxYVsw7x/94.png)
 ###### _Ilustración 94 Actualizar Productos_
 
 ### PRUEBA RF-08
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede eliminar algún producto de la app
 
-
+![95](https://i.postimg.cc/Kz5vWHFb/95.png)
 ###### _Ilustración 95 Prueba RF-08_
 
-
+![96](https://i.postimg.cc/TYs2Bm8K/96.png)
 ###### _Ilustración 96 Eliminar Productos_
 
 ### PRUEBA RF-09
 
-
+![97](https://i.postimg.cc/HnhHDGhq/97.png)
 ###### _Ilustración 97 Prueba RF-09_
 
-
+![98](https://i.postimg.cc/4yrMQXMx/98.png)
 ###### _Ilustración 98 Lista de Productos_
 
 ### PRUEBA RF-10
 
-
+![99](https://i.postimg.cc/wB6rVfWL/99.png)
 ###### _Ilustración 27 Prueba RF-10_
 
 Podemos observar que efectivamente se cumple el Requisito Funcional 10 con la opción de poder realizar la compra
 
-
+![100](https://i.postimg.cc/sxZHXtXd/100.png)
 ###### _Ilustración 100 Añadir las compras del Usuario al carrito_
 
 ### PRUEBA RF-11
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede añadir una nueva categoría a la app
 
-
+![101](https://i.postimg.cc/V63QD90w/101.png)
 ###### _Ilustración 101 Prueba RF-11_
 
-
+![102](https://i.postimg.cc/8PggvHVB/102.png)
 ###### _Ilustración 102 Añadir nueva categoría_
 
 ### PRUEBA RF-12
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede listar la categoría en la app
 
-
+![103](https://i.postimg.cc/TPwzxNrG/103.png)
 ###### _Ilustración 103 Prueba RF-12_
 
-
+![104](https://i.postimg.cc/vTRkWQCH/104.png)
 ###### _Ilustración 104 Listar Categoría_
 
 ### PRUEBA RF-13
 
 En este Requisito Funcional se creó la parte de la vista del Administrador quien es el único que tiene puede modificar la categoría en la app
 
-
+![105](https://i.postimg.cc/Z5YgPss3/105.png)
 ###### _Ilustración 105 Prueba RF-12_
 
-
+![106](https://i.postimg.cc/yYsrBrH5/106.png)
 ###### _Ilustración 106 Modificar categoría_
 
 ### PRUEBA RF-14
 
-
+![107](https://i.postimg.cc/PryVqzfq/107.png)
 ###### _Ilustración 107 Prueba RF-14_
 
-
+![108](https://i.postimg.cc/k56Tw0QV/108.png)
 ###### _Ilustración 108 Eliminar Categoría_
 
 ### PRUEBA RF-15
 
-
+![109](https://i.postimg.cc/7hDXHbp7/109.png)
 ###### _Ilustración 109 Prueba RF-15_
 
-
+![110](https://i.postimg.cc/bwMTGm7q/110.png)
 ###### _Ilustración 110 Mostrar Pedidos_
 
 ## Al finalizar el TestCase 
 
 Podemos visualizar que se ha realizado el plan de pruebas en nuestro proyecto
 
-
+![111](https://i.postimg.cc/90Wt3K7Y/111.png)
 ###### _Ilustración 111 Plan de Pruebas_
 
 

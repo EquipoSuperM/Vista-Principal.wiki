@@ -26,8 +26,8 @@
 **Planeación**
 * [Estructura de desglose de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/9-ESTRUCTURA-DE-DESGLOSE-DE-PROYECTO)
 * [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki/10-DIAGRAMA-DE-ACTIVIDADES-DE-GANTT)
-* [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki/11---Plan-de-Calidad)
+* [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki/11---Plan-de-Calidad)
 * [Test Case (Test link)](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Costos de desarrollo del proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Rol y perfil del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)

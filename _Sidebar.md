@@ -34,7 +34,7 @@
 
 **Producto DRA**
 * [Vistas de Casos de Usos](https://github.com/EquipoSuperM/Vista-Principal/wiki/15-VISTAS-DE-CASOS-DE-USO)
-* [Diagrama de Clases](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Diagrama de Clases](https://github.com/EquipoSuperM/Vista-Principal/wiki/16--DIAGRAMA-DE-CLASES)
 * [Vistas de proceso](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Vistas de implementación](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Gestión de Repositorios Servidor de producción ](https://github.com/EquipoSuperM/Vista-Principal/wiki)

@@ -14,7 +14,7 @@
 * [Objetivos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki/4--OBJETIVOS-DEL-SISTEMA)
 * [Contrato de lanzamiento del equipo de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki/5-CONTRATO-DE-LANZAMIENTO-DEL-EQUIPO-DE-DESARROLLO)
 * [Catálogo de requisitos del sistema](https://github.com/EquipoSuperM/Vista-Principal/wiki/6-CATALOGO-DE-LOS-REQUISITOS-DEL-SISTEMA)
-* [Requisitos de almacenamiento de información](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Requisitos de almacenamiento de información](https://github.com/EquipoSuperM/Vista-Principal/wiki/6.1-REQUISITOS-DE-ALMACENAMIENTO-DE-INFORMACI%C3%93N)
 * [Requisitos funcionales](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Diagramas de casos de usol](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Definición de actores](https://github.com/EquipoSuperM/Vista-Principal/wiki)

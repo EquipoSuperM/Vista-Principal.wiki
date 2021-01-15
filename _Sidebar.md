@@ -24,7 +24,7 @@
 * [Contrato de inicio de lanzamiento de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 
 **Planeación**
-* [Estructura de desglose de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Estructura de desglose de proyecto](https://github.com/EquipoSuperM/Vista-Principal/wiki/9-ESTRUCTURA-DE-DESGLOSE-DE-PROYECTO)
 * [Diagrama de actividades de Gantt](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)
 * [Tareas del Plan de Calidad](https://github.com/EquipoSuperM/Vista-Principal/wiki)

@@ -2,7 +2,7 @@ Para el desarrollo de este proyecto se ocupó la metodología Scrum, es una meto
 
 ## Fase inicial: 
 
-	En esta fase se definieron los requerimientos funcionales que necesitaba el proyecto para su posterior desarrollo. 
+       En esta fase se definieron los requerimientos funcionales que necesitaba el proyecto para su posterior desarrollo. 
 
 	Se determinó una solución técnica que permitiera desarrollar la aplicación de una forma  rápida y ágil.
 

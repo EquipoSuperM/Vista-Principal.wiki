@@ -5,5 +5,5 @@ Los diagramas de clases describen la estructura estática de un sistema.  Una cl
 Un rectángulo es el símbolo que representa a la clase, y se divide en tres áreas. Un diagrama de clases está formado por varios rectángulos de este tipo conectados por líneas que representan las asociaciones o maneras en que las clases se relacionan entre sí.      
 A continuación, mostramos el diagrama de clases de nuestro sistema
 
-
+![Digrama de clases](https://i.postimg.cc/L8TvrKDy/Diagrama-de-clases.png)
 ###### _Ilustración 118 Diagrama de clases_

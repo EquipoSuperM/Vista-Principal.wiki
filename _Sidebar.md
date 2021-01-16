@@ -38,7 +38,7 @@
 * [Vistas de proceso](https://github.com/EquipoSuperM/Vista-Principal/wiki/17--VISTA-DE-PROCESO)
 * [Vistas de implementación](https://github.com/EquipoSuperM/Vista-Principal/wiki/18-VISTAS-DE-IMPLEMENTACI%C3%93N)
 * [Gestión de Repositorios Servidor de producción ](https://github.com/EquipoSuperM/Vista-Principal/wiki/19-GESTI%C3%93N-DE-REPOSITORIOS-SERVIDOR-DE-PRODUCCI%C3%93N)
-* [Metodología de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Metodología de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki/20-METODOLOG%C3%8DA--DE-DESARROLLO)
 
 **Metodología de desarrollo Ejecución**
 * [Sprint 1](https://github.com/EquipoSuperM/Vista-Principal/wiki)

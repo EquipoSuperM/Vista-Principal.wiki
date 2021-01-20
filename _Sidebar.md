@@ -49,4 +49,4 @@
 
 **Cierre**
 * [Anexos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Acronimos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Acronimos](https://github.com/EquipoSuperM/Vista-Principal/wiki/Acronimos)

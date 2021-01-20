@@ -1,1 +1,4 @@
-5	CONTRATO DE LANZAMIENTO DEL EQUIPO DE DESARROLLO
+
+
+![acta1](https://i.postimg.cc/pdRWXZnW/acta-1.png)
+###### _Ilustración 9 Primera reunión con el equipo de desarrollo_

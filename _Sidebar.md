@@ -41,12 +41,12 @@
 * [Metodología de desarrollo](https://github.com/EquipoSuperM/Vista-Principal/wiki/20-METODOLOG%C3%8DA--DE-DESARROLLO)
 
 **Metodología de desarrollo Ejecución**
-* [Sprint 1](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Sprint 2](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Sprint 3](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Sprint 4](https://github.com/EquipoSuperM/Vista-Principal/wiki)
-* [Conclusion](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Sprint 1](https://github.com/EquipoSuperM/Vista-Principal/wiki/21-Sprint-01)
+* [Sprint 2](https://github.com/EquipoSuperM/Vista-Principal/wiki/22-Sprint-02)
+* [Sprint 3](https://github.com/EquipoSuperM/Vista-Principal/wiki/Sprint-03)
+* [Sprint 4](https://github.com/EquipoSuperM/Vista-Principal/wiki/Sprint-04)
+* [Conclusion](https://github.com/EquipoSuperM/Vista-Principal/wiki/CONCLUSI%C3%93N)
 
 **Cierre**
-* [Anexos](https://github.com/EquipoSuperM/Vista-Principal/wiki)
+* [Anexos](https://github.com/EquipoSuperM/Vista-Principal/wiki/ANEXOS)
 * [Acronimos](https://github.com/EquipoSuperM/Vista-Principal/wiki/Acronimos)
